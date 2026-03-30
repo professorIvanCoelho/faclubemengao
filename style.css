@@ -1,0 +1,15 @@
+body{
+  background-color: rgb(255, 130, 130);
+}
+
+.imagem{
+  width: 400px;
+}
+
+#titulo{
+  color: orange;
+}
+
+p{
+  font-size: 24px;
+}
